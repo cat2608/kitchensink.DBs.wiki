@@ -16,7 +16,7 @@ We can **assign** an initial value to our variable:
 An object can be created with figure brackets {…} with an optional list of properties. A property is a “key: value” pair, where key is a string (also called a “property name”), and value can be anything.
 
 ```
-var user = {}; // Creating and emty object
+var user = {}; // Creating an empty object
 user.name = 'Bill';
 user.phoneCountryCode = 44;
 ```
