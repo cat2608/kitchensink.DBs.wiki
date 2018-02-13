@@ -37,7 +37,9 @@ How to add more _properties_ to an **Object**:
 `objectName.NEW_PROPERTY = MY_VALUE(any type)` -> `user.country = 'United Kingdom';`
 
 How to add more _elements_ to an **Array**:
+
 `currencies.push('USD'); // Adds to the end`
+
 `currencies.unshift('BRL'); // Adds to the front`
 
 Let's add this array to our user object:
