@@ -52,7 +52,8 @@ How to loop over an Array:
 
 ```
 for (var i = 0; i < currencies.length; i++) {
-  // Overwrite all the items for their lower case version and assign back to the variable:
+  // Overwrite all the items for their lower case version
+  // and assign back to the variable:
   currencies[i] = currencies[i].toLowerCase();
 }
 ```
